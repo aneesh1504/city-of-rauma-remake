@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Project Rauma Icon - Finnish Town -->
+  <rect width="128" height="128" fill="#4a7c59"/>
+  
+  <!-- Water -->
+  <path d="M0 80 Q32 70 64 85 Q96 100 128 90 L128 128 L0 128 Z" fill="#3d7eaa"/>
+  
+  <!-- House 1 - Red wooden house -->
+  <rect x="20" y="45" width="25" height="20" fill="#8b2323"/>
+  <polygon points="20,45 32.5,30 45,45" fill="#5c1515"/>
+  <rect x="28" y="50" width="8" height="10" fill="#f5f5dc"/>
+  
+  <!-- House 2 - Yellow house -->
+  <rect x="55" y="50" width="20" height="18" fill="#daa520"/>
+  <polygon points="55,50 65,38 75,50" fill="#b8860b"/>
+  <rect x="60" y="55" width="6" height="8" fill="#f5f5dc"/>
+  
+  <!-- Tree -->
+  <polygon points="100,65 110,40 120,65" fill="#2d5a27"/>
+  <rect x="108" y="65" width="4" height="8" fill="#4a3728"/>
+  
+  <!-- Text -->
+  <text x="64" y="115" font-family="Arial" font-size="12" fill="white" text-anchor="middle">RAUMA</text>
+</svg>
+
